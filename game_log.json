@@ -1,0 +1,792 @@
+[
+  {
+    "round": 1,
+    "type": "play_log",
+    "player": "Player1",
+    "target_rank": "A",
+    "declared": {
+      "count": 2,
+      "rank": "A"
+    },
+    "actual_cards": [
+      "A",
+      "A"
+    ],
+    "lie": false,
+    "hand_after": [
+      "K",
+      "K",
+      "Q"
+    ]
+  },
+  {
+    "round": 1,
+    "type": "challenge_log",
+    "challenger": "Player2",
+    "target": "Player1",
+    "success": false,
+    "declared": {
+      "count": 2,
+      "rank": "A"
+    },
+    "actual_cards": [
+      "A",
+      "A"
+    ]
+  },
+  {
+    "round": 1,
+    "type": "punish_log",
+    "player": "Player2",
+    "reason": "质疑失败",
+    "dead": false
+  },
+  {
+    "round": 2,
+    "type": "play_log",
+    "player": "Player1",
+    "target_rank": "A",
+    "declared": {
+      "count": 1,
+      "rank": "A"
+    },
+    "actual_cards": [
+      "A"
+    ],
+    "lie": false,
+    "hand_after": [
+      "Q",
+      "K",
+      "A",
+      "Q"
+    ]
+  },
+  {
+    "round": 2,
+    "type": "challenge_log",
+    "challenger": "Player2",
+    "target": "Player1",
+    "success": false,
+    "declared": {
+      "count": 1,
+      "rank": "A"
+    },
+    "actual_cards": [
+      "A"
+    ]
+  },
+  {
+    "round": 2,
+    "type": "punish_log",
+    "player": "Player2",
+    "reason": "质疑失败",
+    "dead": false
+  },
+  {
+    "round": 3,
+    "type": "play_log",
+    "player": "Player1",
+    "target_rank": "Q",
+    "declared": {
+      "count": 1,
+      "rank": "Q"
+    },
+    "actual_cards": [
+      "Q"
+    ],
+    "lie": false,
+    "hand_after": [
+      "K",
+      "A",
+      "A",
+      "K"
+    ]
+  },
+  {
+    "round": 3,
+    "type": "challenge_log",
+    "challenger": "Player2",
+    "target": "Player1",
+    "success": false,
+    "declared": {
+      "count": 1,
+      "rank": "Q"
+    },
+    "actual_cards": [
+      "Q"
+    ]
+  },
+  {
+    "round": 3,
+    "type": "punish_log",
+    "player": "Player2",
+    "reason": "质疑失败",
+    "dead": true
+  },
+  {
+    "round": 4,
+    "type": "play_log",
+    "player": "Player1",
+    "target_rank": "Q",
+    "declared": {
+      "count": 1,
+      "rank": "Q"
+    },
+    "actual_cards": [
+      "Q"
+    ],
+    "lie": false,
+    "hand_after": [
+      "Joker",
+      "A",
+      "A",
+      "A"
+    ]
+  },
+  {
+    "round": 4,
+    "type": "play_log",
+    "player": "Player3",
+    "target_rank": "Q",
+    "declared": {
+      "count": 2,
+      "rank": "Q"
+    },
+    "actual_cards": [
+      "Q",
+      "Q"
+    ],
+    "lie": false,
+    "hand_after": [
+      "K",
+      "Q",
+      "K"
+    ]
+  },
+  {
+    "round": 4,
+    "type": "play_log",
+    "player": "Player4",
+    "target_rank": "Q",
+    "declared": {
+      "count": 3,
+      "rank": "K"
+    },
+    "actual_cards": [
+      "Q",
+      "Joker",
+      "A"
+    ],
+    "lie": true,
+    "hand_after": [
+      "K",
+      "K"
+    ]
+  },
+  {
+    "round": 4,
+    "type": "play_log",
+    "player": "Player1",
+    "target_rank": "Q",
+    "declared": {
+      "count": 1,
+      "rank": "JOKER"
+    },
+    "actual_cards": [
+      "Joker"
+    ],
+    "lie": false,
+    "hand_after": [
+      "A",
+      "A",
+      "A"
+    ]
+  },
+  {
+    "round": 4,
+    "type": "play_log",
+    "player": "Player3",
+    "target_rank": "Q",
+    "declared": {
+      "count": 1,
+      "rank": "Q"
+    },
+    "actual_cards": [
+      "Q"
+    ],
+    "lie": false,
+    "hand_after": [
+      "K",
+      "K"
+    ]
+  },
+  {
+    "round": 4,
+    "type": "play_log",
+    "player": "Player4",
+    "target_rank": "Q",
+    "declared": {
+      "count": 2,
+      "rank": "K"
+    },
+    "actual_cards": [
+      "K",
+      "K"
+    ],
+    "lie": true,
+    "hand_after": []
+  },
+  {
+    "round": 4,
+    "type": "play_log",
+    "player": "Player1",
+    "target_rank": "Q",
+    "declared": {
+      "count": 1,
+      "rank": "JOKER"
+    },
+    "actual_cards": [
+      "A"
+    ],
+    "lie": true,
+    "hand_after": [
+      "A",
+      "A"
+    ]
+  },
+  {
+    "round": 4,
+    "type": "play_log",
+    "player": "Player3",
+    "target_rank": "Q",
+    "declared": {
+      "count": 1,
+      "rank": "K"
+    },
+    "actual_cards": [
+      "K"
+    ],
+    "lie": true,
+    "hand_after": [
+      "K"
+    ]
+  },
+  {
+    "round": 4,
+    "type": "challenge_log",
+    "challenger": "Player4",
+    "target": "Player3",
+    "success": true,
+    "declared": {
+      "count": 1,
+      "rank": "K"
+    },
+    "actual_cards": [
+      "K"
+    ]
+  },
+  {
+    "round": 4,
+    "type": "punish_log",
+    "player": "Player3",
+    "reason": "说谎被揭穿",
+    "dead": false
+  },
+  {
+    "round": 5,
+    "type": "play_log",
+    "player": "Player1",
+    "target_rank": "A",
+    "declared": {
+      "count": 3,
+      "rank": "A"
+    },
+    "actual_cards": [
+      "A",
+      "A",
+      "A"
+    ],
+    "lie": false,
+    "hand_after": [
+      "Q",
+      "K"
+    ]
+  },
+  {
+    "round": 5,
+    "type": "play_log",
+    "player": "Player3",
+    "target_rank": "A",
+    "declared": {
+      "count": 1,
+      "rank": "A"
+    },
+    "actual_cards": [
+      "A"
+    ],
+    "lie": false,
+    "hand_after": [
+      "Q",
+      "K",
+      "A",
+      "Joker"
+    ]
+  },
+  {
+    "round": 5,
+    "type": "challenge_log",
+    "challenger": "Player4",
+    "target": "Player3",
+    "success": false,
+    "declared": {
+      "count": 1,
+      "rank": "A"
+    },
+    "actual_cards": [
+      "A"
+    ]
+  },
+  {
+    "round": 5,
+    "type": "punish_log",
+    "player": "Player4",
+    "reason": "质疑失败",
+    "dead": false
+  },
+  {
+    "round": 6,
+    "type": "play_log",
+    "player": "Player1",
+    "target_rank": "K",
+    "declared": {
+      "count": 2,
+      "rank": "K"
+    },
+    "actual_cards": [
+      "K",
+      "Q"
+    ],
+    "lie": true,
+    "hand_after": [
+      "A",
+      "Q",
+      "Q"
+    ]
+  },
+  {
+    "round": 6,
+    "type": "play_log",
+    "player": "Player3",
+    "target_rank": "K",
+    "declared": {
+      "count": 1,
+      "rank": "K"
+    },
+    "actual_cards": [
+      "K"
+    ],
+    "lie": false,
+    "hand_after": [
+      "Q",
+      "Joker",
+      "K",
+      "A"
+    ]
+  },
+  {
+    "round": 6,
+    "type": "challenge_log",
+    "challenger": "Player4",
+    "target": "Player3",
+    "success": false,
+    "declared": {
+      "count": 1,
+      "rank": "K"
+    },
+    "actual_cards": [
+      "K"
+    ]
+  },
+  {
+    "round": 6,
+    "type": "punish_log",
+    "player": "Player4",
+    "reason": "质疑失败",
+    "dead": false
+  },
+  {
+    "round": 7,
+    "type": "play_log",
+    "player": "Player1",
+    "target_rank": "K",
+    "declared": {
+      "count": 1,
+      "rank": "K"
+    },
+    "actual_cards": [
+      "K"
+    ],
+    "lie": false,
+    "hand_after": [
+      "A",
+      "K",
+      "Q",
+      "Q"
+    ]
+  },
+  {
+    "round": 7,
+    "type": "challenge_log",
+    "challenger": "Player3",
+    "target": "Player1",
+    "success": false,
+    "declared": {
+      "count": 1,
+      "rank": "K"
+    },
+    "actual_cards": [
+      "K"
+    ]
+  },
+  {
+    "round": 7,
+    "type": "punish_log",
+    "player": "Player3",
+    "reason": "质疑失败",
+    "dead": false
+  },
+  {
+    "round": 8,
+    "type": "play_log",
+    "player": "Player1",
+    "target_rank": "K",
+    "declared": {
+      "count": 1,
+      "rank": "K"
+    },
+    "actual_cards": [
+      "K"
+    ],
+    "lie": false,
+    "hand_after": [
+      "Joker",
+      "Q",
+      "Q",
+      "A"
+    ]
+  },
+  {
+    "round": 8,
+    "type": "challenge_log",
+    "challenger": "Player3",
+    "target": "Player1",
+    "success": false,
+    "declared": {
+      "count": 1,
+      "rank": "K"
+    },
+    "actual_cards": [
+      "K"
+    ]
+  },
+  {
+    "round": 8,
+    "type": "punish_log",
+    "player": "Player3",
+    "reason": "质疑失败",
+    "dead": false
+  },
+  {
+    "round": 9,
+    "type": "play_log",
+    "player": "Player1",
+    "target_rank": "A",
+    "declared": {
+      "count": 2,
+      "rank": "A"
+    },
+    "actual_cards": [
+      "A",
+      "A"
+    ],
+    "lie": false,
+    "hand_after": [
+      "Joker",
+      "Q",
+      "K"
+    ]
+  },
+  {
+    "round": 9,
+    "type": "play_log",
+    "player": "Player3",
+    "target_rank": "A",
+    "declared": {
+      "count": 3,
+      "rank": "A"
+    },
+    "actual_cards": [
+      "A",
+      "A",
+      "K"
+    ],
+    "lie": true,
+    "hand_after": [
+      "K",
+      "K"
+    ]
+  },
+  {
+    "round": 9,
+    "type": "play_log",
+    "player": "Player4",
+    "target_rank": "A",
+    "declared": {
+      "count": 3,
+      "rank": "Q"
+    },
+    "actual_cards": [
+      "A",
+      "Q",
+      "Q"
+    ],
+    "lie": true,
+    "hand_after": [
+      "Q",
+      "Q"
+    ]
+  },
+  {
+    "round": 9,
+    "type": "challenge_log",
+    "challenger": "Player1",
+    "target": "Player4",
+    "success": true,
+    "declared": {
+      "count": 3,
+      "rank": "Q"
+    },
+    "actual_cards": [
+      "A",
+      "Q",
+      "Q"
+    ]
+  },
+  {
+    "round": 9,
+    "type": "punish_log",
+    "player": "Player4",
+    "reason": "说谎被揭穿",
+    "dead": false
+  },
+  {
+    "round": 10,
+    "type": "play_log",
+    "player": "Player1",
+    "target_rank": "A",
+    "declared": {
+      "count": 1,
+      "rank": "A"
+    },
+    "actual_cards": [
+      "A"
+    ],
+    "lie": false,
+    "hand_after": [
+      "K",
+      "Q",
+      "Joker",
+      "Q"
+    ]
+  },
+  {
+    "round": 10,
+    "type": "play_log",
+    "player": "Player3",
+    "target_rank": "A",
+    "declared": {
+      "count": 3,
+      "rank": "Q"
+    },
+    "actual_cards": [
+      "Q",
+      "K",
+      "Q"
+    ],
+    "lie": true,
+    "hand_after": [
+      "Q",
+      "Q"
+    ]
+  },
+  {
+    "round": 10,
+    "type": "play_log",
+    "player": "Player4",
+    "target_rank": "A",
+    "declared": {
+      "count": 3,
+      "rank": "K"
+    },
+    "actual_cards": [
+      "A",
+      "A",
+      "K"
+    ],
+    "lie": true,
+    "hand_after": [
+      "K",
+      "K"
+    ]
+  },
+  {
+    "round": 10,
+    "type": "challenge_log",
+    "challenger": "Player1",
+    "target": "Player4",
+    "success": true,
+    "declared": {
+      "count": 3,
+      "rank": "K"
+    },
+    "actual_cards": [
+      "A",
+      "A",
+      "K"
+    ]
+  },
+  {
+    "round": 10,
+    "type": "punish_log",
+    "player": "Player4",
+    "reason": "说谎被揭穿",
+    "dead": true
+  },
+  {
+    "round": 11,
+    "type": "play_log",
+    "player": "Player1",
+    "target_rank": "K",
+    "declared": {
+      "count": 2,
+      "rank": "K"
+    },
+    "actual_cards": [
+      "K",
+      "K"
+    ],
+    "lie": false,
+    "hand_after": [
+      "Q",
+      "Joker",
+      "Joker"
+    ]
+  },
+  {
+    "round": 11,
+    "type": "play_log",
+    "player": "Player3",
+    "target_rank": "K",
+    "declared": {
+      "count": 1,
+      "rank": "A"
+    },
+    "actual_cards": [
+      "A"
+    ],
+    "lie": true,
+    "hand_after": [
+      "A",
+      "Q",
+      "A",
+      "Q"
+    ]
+  },
+  {
+    "round": 11,
+    "type": "challenge_log",
+    "challenger": "Player1",
+    "target": "Player3",
+    "success": true,
+    "declared": {
+      "count": 1,
+      "rank": "A"
+    },
+    "actual_cards": [
+      "A"
+    ]
+  },
+  {
+    "round": 11,
+    "type": "punish_log",
+    "player": "Player3",
+    "reason": "说谎被揭穿",
+    "dead": false
+  },
+  {
+    "round": 12,
+    "type": "play_log",
+    "player": "Player1",
+    "target_rank": "A",
+    "declared": {
+      "count": 1,
+      "rank": "A"
+    },
+    "actual_cards": [
+      "A"
+    ],
+    "lie": false,
+    "hand_after": [
+      "K",
+      "Q",
+      "Joker",
+      "K"
+    ]
+  },
+  {
+    "round": 12,
+    "type": "play_log",
+    "player": "Player3",
+    "target_rank": "A",
+    "declared": {
+      "count": 2,
+      "rank": "A"
+    },
+    "actual_cards": [
+      "A",
+      "A"
+    ],
+    "lie": false,
+    "hand_after": [
+      "K",
+      "Joker",
+      "A"
+    ]
+  },
+  {
+    "round": 12,
+    "type": "challenge_log",
+    "challenger": "Player1",
+    "target": "Player3",
+    "success": false,
+    "declared": {
+      "count": 2,
+      "rank": "A"
+    },
+    "actual_cards": [
+      "A",
+      "A"
+    ]
+  },
+  {
+    "round": 12,
+    "type": "punish_log",
+    "player": "Player1",
+    "reason": "质疑失败",
+    "dead": true
+  },
+  {
+    "type": "game_result",
+    "winner": "Player3"
+  }
+]
